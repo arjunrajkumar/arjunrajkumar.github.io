@@ -17,6 +17,7 @@ format:
 <p class="learning-progress">(120 hours down the Bitcoin rabbit hole)</p>
 </div>
 
+- [P2WSH](p2wsh/)
 - [Using Merkle trees to prove transaction inclusion](using-merkle-trees-to-prove-transaction-inclusion/)
 - [Proof-of-work, target & difficulty](proof-of-work-target-and-difficulty/)
 - [Block version](block-version/)

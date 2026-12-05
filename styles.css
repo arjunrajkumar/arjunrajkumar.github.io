@@ -102,6 +102,11 @@ a:visited {
   color: #000;
 }
 
+.post-page p code,
+.post-page li code {
+  overflow-wrap: anywhere;
+}
+
 /* Classic notebook layout, following Jake VanderPlas's example:
    https://jakevdp.github.io/blog/2018/09/13/waiting-time-paradox/
    Quarto supplies the saved execution counts; these are not page counters. */
