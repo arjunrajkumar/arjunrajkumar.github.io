@@ -18,8 +18,6 @@ format:
 
 - [Analysing 50 bitcoin that moved after 17 years](analysing/)
 
-<p class="learning-index"><a href="learnings/">More learnings</a></p>
-
 <h2 class="subtitle">Previous work</h2>
 
 - One of two early Rails developers on the core team building <a href="https://www.linkedin.com/company/lummo-official/about/" rel="noopener noreferrer" target="_blank">Lummo</a>’s backend and GraphQL APIs. Its bookkeeping app served small businesses in Indonesia and reached 2 million monthly active users.
