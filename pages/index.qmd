@@ -16,7 +16,7 @@ format:
 <h2 class="subtitle">Exploring Bitcoin</h2>
 </div>
 
-- [Analysing 50 bitcoin that moved after 17 years](analysing/)
+- [Analysing 50 bitcoins that moved after 17 years](analysing/)
 
 <h2 class="subtitle">Previous work</h2>
 
