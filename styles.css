@@ -297,6 +297,11 @@ a:visited {
   margin: 0 0 1rem;
 }
 
+.post-section > ul + p,
+.post-section > ol + p {
+  margin-top: 1rem;
+}
+
 .post-section blockquote {
   margin: 0 0 1.25rem;
   padding-inline-start: 1rem;
