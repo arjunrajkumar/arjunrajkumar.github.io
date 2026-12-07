@@ -1,6 +1,6 @@
 ---
 pagetitle: Arjun Rajkumar
-description: Arjun Rajkumar. Exploring Bitcoin fundamentals. Previously a Ruby on Rails software developer.
+description: Arjun Rajkumar. Exploring Bitcoin. Previously a Ruby on Rails software developer.
 format:
   html:
     template: ../_quarto/home.html
@@ -13,23 +13,12 @@ format:
 # Arjun Rajkumar
 
 <div class="bitcoin-intro">
-<h2 class="subtitle">Exploring Bitcoin fundamentals</h2>
+<h2 class="subtitle">Exploring Bitcoin</h2>
 </div>
 
-- [P2WSH](p2wsh/)
-- [Using Merkle trees to prove transaction inclusion](using-merkle-trees-to-prove-transaction-inclusion/)
-- [Proof-of-work, target & difficulty](proof-of-work-target-and-difficulty/)
-- [Block version](block-version/)
-- [Sending some bitcoins (testnet)](sending-some-bitcoins-testnet/)
-- [Validating each input has a correct ScriptSig](validating-each-input-has-a-correct-scriptsig/)
-- [Uncompressing a public key](uncompressing-a-public-key/)
-- [How can I prove I know a secret without revealing it?](proving-knowledge-of-a-secret/)
-- [My understanding of elliptic curves](elliptical-curves/)
-- [Division in a finite field](division-in-a-finite-field/)
-- [Finite Fields in cryptography](finite-fields-in-cryptography/)
-- [Programming Bitcoin](https://github.com/arjunrajkumar/programmingbitcoin/) exercises
-- Deconstructing a [payment transaction](deconstructing-a-payment-transaction/)
-- Verifying a [transaction signature](verifying-bitcoin-transaction-signature/)
+- [Analysing 50 bitcoin that moved after 17 years](analysing/)
+
+<p class="learning-index"><a href="learnings/">More learnings</a></p>
 
 <h2 class="subtitle">Previous work</h2>
 

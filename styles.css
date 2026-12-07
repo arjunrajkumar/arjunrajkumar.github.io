@@ -79,6 +79,10 @@ a:visited {
   margin-top: 2rem;
 }
 
+.home-page > .learning-index {
+  margin: 1rem 0 2rem;
+}
+
 .home-page > ul > li + li,
 .post-section > ul > li + li,
 .post-section > ol > li + li {
