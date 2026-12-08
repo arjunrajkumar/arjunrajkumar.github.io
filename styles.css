@@ -124,12 +124,22 @@ a:visited {
   min-width: 0;
 }
 
-.post-page .cell > .cell-code {
+.post-page .cell > .cell-code,
+.post-page .cell > details.code-fold {
   margin: 0;
   padding: 6px;
   border: 1px solid #cfcfcf;
   border-radius: 2px;
   background: #f7f7f7;
+}
+
+.post-page .cell > details.code-fold > summary {
+  cursor: pointer;
+  font: 13px/1.428571 var(--notebook-font);
+}
+
+.post-page .cell > details.code-fold[open] > summary {
+  margin-bottom: 6px;
 }
 
 .post-page .cell-output {
@@ -140,7 +150,7 @@ a:visited {
   overflow-wrap: anywhere;
 }
 
-.post-page .cell:has(> .cell-code)::before,
+.post-page .cell:has(> .cell-code, > details.code-fold)::before,
 .post-page .cell-output-display[data-execution_count]::before {
   position: absolute;
   box-sizing: border-box;
@@ -150,14 +160,14 @@ a:visited {
   white-space: nowrap;
 }
 
-.post-page .cell:has(> .cell-code)::before {
+.post-page .cell:has(> .cell-code, > details.code-fold)::before {
   content: "In [ ]:";
   top: 7px;
   left: 0;
   color: #303f9f;
 }
 
-.post-page .cell[data-execution_count]:has(> .cell-code)::before {
+.post-page .cell[data-execution_count]:has(> .cell-code, > details.code-fold)::before {
   content: "In [" attr(data-execution_count) "]:";
 }
 
