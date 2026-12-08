@@ -16,7 +16,7 @@ format:
 <h2 class="subtitle">Exploring Bitcoin</h2>
 </div>
 
-- [Analysing 50 bitcoins that moved after 17 years](analysing/)
+- [Analysing 50 bitcoins that moved after 17 years](analysing/) <span class="post-date"><time datetime="2026-12-05">5 Dec 2026</time></span>
 
 <h2 class="subtitle">Previous work</h2>
 

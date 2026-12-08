@@ -83,7 +83,8 @@ a:visited {
   margin: 1rem 0 2rem;
 }
 
-.home-page .work-dates {
+.home-page .work-dates,
+.home-page .post-date {
   display: block;
   margin-top: 0.25rem;
   color: #666;
@@ -302,6 +303,12 @@ a:visited {
   font-size: 1.15em;
   line-height: 1.4;
   font-weight: 700;
+}
+
+.post-header .post-dates {
+  margin: 0.5rem 0 0;
+  color: #666;
+  font-size: 0.875rem;
 }
 
 #one-point-many-lines,

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="$description$">
     <title>$pagetitle$</title>
-    <link rel="stylesheet" href="../styles.css?v=24">
+    <link rel="stylesheet" href="../styles.css?v=25">
   </head>
   <body>
     <main class="post-page">
@@ -13,6 +13,9 @@
         <header class="post-header">
           <a class="home-link" href="../">Home</a>
           <h1 id="post-title">$title$</h1>
+$if(date)$
+          <p class="post-dates">Published $date$$if(date-modified)$ · Updated $date-modified$$endif$</p>
+$endif$
         </header>
 $body$
       </article>
