@@ -26,14 +26,14 @@ format:
 
 <h2 class="subtitle">Writing &amp; code:</h2>
 
-- <a href="https://medium.com/@ArjunRajkumar/keeping-my-ruby-class-methods-small-and-focussed-d76d69c23ddc" rel="noopener noreferrer" target="_blank">Keeping Ruby methods small and focused</a> — September 2022
-- <a href="https://www.youtube.com/watch?v=jy0jLrEWPqA" rel="noopener noreferrer" target="_blank">Code walkthrough: a Rails + Hotwire Shopify app</a> — March 2022 · Video
-- <a href="https://gist.github.com/arjunrajkumar/177dea0b1e0e6092ac806772512641ab" rel="noopener noreferrer" target="_blank">Notes from Chris Oliver’s Ruby metaprogramming course</a> — November 2020
-- <a href="https://gist.github.com/arjunrajkumar/0640c8f576e5a4b950d62c2738849272" rel="noopener noreferrer" target="_blank">Lessons from nine months at a startup</a> — November 2020
-- <a href="https://dev.to/arjunrajkumar/building-a-shopify-app-with-rails-react-and-graphql-3651" rel="noopener noreferrer" target="_blank">Building a Shopify app with Rails, React and GraphQL</a> — June 2020
-- <a href="https://dev.to/arjunrajkumar/integration-unit-tests-with-tdd-in-rails-3230" rel="noopener noreferrer" target="_blank">Integration &amp; unit tests with TDD in Rails</a> — January 2020
-- <a href="https://medium.com/@ArjunRajkumar/using-shape-up-to-build-a-shopify-app-bf913408af9" rel="noopener noreferrer" target="_blank">Using Shape Up to build a Shopify app</a> — October 2019
-- <a href="https://medium.com/@ArjunRajkumar/getting-computers-to-see-better-than-humans-346d96634f73" rel="noopener noreferrer" target="_blank">Building a dog-breed classifier with deep learning</a> — November 2017
+- <a href="https://medium.com/@ArjunRajkumar/keeping-my-ruby-class-methods-small-and-focussed-d76d69c23ddc" rel="noopener noreferrer" target="_blank">Keeping Ruby methods small and focused</a> <span class="post-date">September 2022</span>
+- <a href="https://www.youtube.com/watch?v=jy0jLrEWPqA" rel="noopener noreferrer" target="_blank">Code walkthrough: a Rails + Hotwire Shopify app</a> <span class="post-date">March 2022 · Video</span>
+- <a href="https://gist.github.com/arjunrajkumar/177dea0b1e0e6092ac806772512641ab" rel="noopener noreferrer" target="_blank">Notes from Chris Oliver’s Ruby metaprogramming course</a> <span class="post-date">November 2020</span>
+- <a href="https://gist.github.com/arjunrajkumar/0640c8f576e5a4b950d62c2738849272" rel="noopener noreferrer" target="_blank">Lessons from nine months at a startup</a> <span class="post-date">November 2020</span>
+- <a href="https://dev.to/arjunrajkumar/building-a-shopify-app-with-rails-react-and-graphql-3651" rel="noopener noreferrer" target="_blank">Building a Shopify app with Rails, React and GraphQL</a> <span class="post-date">June 2020</span>
+- <a href="https://dev.to/arjunrajkumar/integration-unit-tests-with-tdd-in-rails-3230" rel="noopener noreferrer" target="_blank">Integration &amp; unit tests with TDD in Rails</a> <span class="post-date">January 2020</span>
+- <a href="https://medium.com/@ArjunRajkumar/using-shape-up-to-build-a-shopify-app-bf913408af9" rel="noopener noreferrer" target="_blank">Using Shape Up to build a Shopify app</a> <span class="post-date">October 2019</span>
+- <a href="https://medium.com/@ArjunRajkumar/getting-computers-to-see-better-than-humans-346d96634f73" rel="noopener noreferrer" target="_blank">Building a dog-breed classifier with deep learning</a> <span class="post-date">November 2017</span>
 
 ```{=html}
 </main>
