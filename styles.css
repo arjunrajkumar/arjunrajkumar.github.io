@@ -85,10 +85,21 @@ a:visited {
 
 .home-page .work-dates,
 .home-page .post-date {
-  display: block;
-  margin-top: 0.25rem;
   color: #666;
   font-size: 0.875rem;
+}
+
+.home-page .work-dates {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.home-page .post-date {
+  white-space: nowrap;
+}
+
+.home-page .post-date::before {
+  content: "— ";
 }
 
 .home-page > ul > li + li,
