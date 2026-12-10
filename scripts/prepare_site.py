@@ -16,6 +16,7 @@ pages = {
     "pages/index.html": "index.html",
     "pages/learnings.html": "learnings/index.html",
     "notebooks/p2wsh/index.html": "analysing/index.html",
+    "notebooks/p2sh/index.html": "sha-1-bounty-winner/index.html",
     "notebooks/merkle_tree/index.html": "using-merkle-trees-to-prove-transaction-inclusion/index.html",
     "notebooks/calculating-target/index.html": "proof-of-work-target-and-difficulty/index.html",
     "notebooks/block-version/index.html": "block-version/index.html",
@@ -90,6 +91,12 @@ def write_redirect(old_url, url, title, link_text):
 
 
 # Keep old bookmarks working when a page moves.
+sha1_bounty_title = "Analysing Peter Todd's SHA-1 bounty winner"
+write_redirect(
+    "p2sh/index.html", "/sha-1-bounty-winner/",
+    sha1_bounty_title, sha1_bounty_title,
+)
+
 analysis_title = "Analysing 50 bitcoin that moved after 17 years"
 for old_url in ("p2wsh/index.html", "segwit/index.html", "notebooks/segwit/index.html"):
     write_redirect(old_url, "/analysing/", analysis_title, analysis_title)

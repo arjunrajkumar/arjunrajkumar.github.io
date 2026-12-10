@@ -5,6 +5,7 @@ project:
     - pages/index.qmd
     - pages/learnings.qmd
     - notebooks/p2wsh/index.ipynb
+    - notebooks/p2sh/index.ipynb
     - notebooks/merkle_tree/index.ipynb
     - notebooks/calculating-target/index.ipynb
     - notebooks/block-version/index.ipynb

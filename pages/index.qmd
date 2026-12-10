@@ -16,13 +16,14 @@ format:
 <h2 class="subtitle">Exploring Bitcoin</h2>
 </div>
 
+- [Analysing Peter Todd's SHA-1 bounty winner](sha-1-bounty-winner/) <span class="post-date"><time datetime="2026-12-10">10 Dec 2026</time></span>
 - [Analysing 50 bitcoins that moved after 17 years](analysing/) <span class="post-date"><time datetime="2026-12-05">5 Dec 2026</time></span>
 
-<h2 class="subtitle">Previous work</h2>
+<h2 class="subtitle">Previous work highlights</h2>
 
-- Built and grew B2B SaaS apps used by 1,000+ businesses each month for inventory management, bulk image processing, and SEO. Also <a href="https://x.com/arjun_builds/status/1715144917595693159" rel="noopener noreferrer" target="_blank">sold</a> one SaaS product and managed its technical handover. <span class="work-dates">Aug 2022 – Oct 2026</span>
+- Built and grew B2B SaaS apps used by 1,000+ Shopify stores each month for bulk image processing and SEO. Also <a href="https://x.com/arjun_builds/status/1715144917595693159" rel="noopener noreferrer" target="_blank">sold</a> one SaaS product and managed its technical handover. <span class="work-dates">Aug 2022 – Oct 2026</span>
 - First hire at  <a href="https://www.forsbergplustwo.com/" rel="noopener noreferrer" target="_blank">Forsberg+two</a>, a Copenhagen-based app development studio serving around 85,000 businesses. Bullet-proofed four production apps by adding unit & integration tests, and contributed to the shared Rails engine. <span class="work-dates">Nov 2020 – Apr 2022</span>
-- One of two early Rails developers on the core team building <a href="https://www.linkedin.com/company/lummo-official/about/" rel="noopener noreferrer" target="_blank">Lummo</a>’s backend and GraphQL APIs. Its bookkeeping app served small businesses in Indonesia and reached 2 million monthly active users. <span class="work-dates">Mar 2019 – Nov 2020</span>
+- One of two early Rails developers on the core team building <a href="https://www.linkedin.com/company/lummo-official/about/" rel="noopener noreferrer" target="_blank">Lummo</a>’s backend and GraphQL APIs. Its bookkeeping app served small businesses in Indonesia and reached 2 million monthly active users. <span class="work-dates">Mar 2019 – Oct 2020</span>
 
 <h2 class="subtitle">Writing &amp; code:</h2>
 
